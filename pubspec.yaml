@@ -1,0 +1,94 @@
+name: mediapp
+description: "Aplicación móvil para captura y procesamiento de imágenes médicas y geolocalización."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.3.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  flutter_js: ^0.8.0
+  http: ^1.0.0
+
+  encrypt: ^5.0.3
+  dart_des: ^1.0.2
+
+  flutter_dotenv: ^5.1.0 
+
+  # 📸 Cámara, imágenes y multimedia
+  camera: ^0.11.2
+  image_picker: ^1.2.0
+  photo_manager: ^3.7.1
+  exif: ^3.3.0
+  lottie: ^3.3.2
+  audioplayers: ^6.5.1
+  record: ^5.2.1
+  vibration: ^3.1.4 # Ya está en una versión reciente
+
+  # 🤖 Inteligencia artificial / OCR / Escáner
+  google_mlkit_text_recognition: ^0.15.0
+  mobile_scanner: ^7.1.2
+
+  flutter_background_service: ^5.0.1
+  flutter_background_service_android: ^6.2.2 # Específico para Android
+
+  # 🌍 Geolocalización y conectividad
+  geolocator: ^14.0.2
+  flutter_map: ^8.2.2 # Reemplazo para Google Maps
+  flutter_map_marker_cluster: ^8.2.2 # <--- Añade esta línea
+  latlong2: ^0.9.1 # Complemento para flutter_map
+  web_socket_channel: ^3.0.3 # Para comunicación en tiempo real
+  connectivity_plus: ^7.0.0
+
+  # 📂 Almacenamiento y base de datos
+  path_provider: ^2.1.5
+  shared_preferences: ^2.5.3
+  sqflite: ^2.4.2
+  disk_space_2: ^1.0.11
+
+  # 🔒 Permisos y autenticación
+  permission_handler: ^12.0.1
+  local_auth: ^2.3.0
+
+  flutter_screenutil: ^5.9.0
+
+
+  # 🛠 Utilidades y estado
+  device_info_plus: ^12.1.0
+  intl: ^0.20.2
+  provider: ^6.1.5+1
+  get_it: ^8.2.0
+
+  # 🎨 UI y notificaciones
+  cupertino_icons: ^1.0.8
+  flutter_local_notifications: ^19.4.2
+  url_launcher: ^6.3.0 # Añade esta línea
+  flutter_staggered_animations: ^1.1.1 
+  flutter_native_splash: ^2.2.11
+  http_parser: ^4.1.2
+  mapbox_maps_flutter: ^2.17.0
+  battery_plus: ^7.0.0
+  flutter_ringtone_player: ^4.0.0+4
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/icons/
+    - assets/images/
+    - assets/sounds/
+    - assets/lottie/Loading.json
+    - assets/Js/crypto-js.js
+    - .env      
+
+dependency_overrides:
+  record_linux: 1.2.1
